@@ -1,0 +1,86 @@
+#line 1 "/Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/diagram.json"
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 106.2, "left": 47.4, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 515,
+      "left": 57.6,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": 563,
+      "left": 192,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn3",
+      "top": 515,
+      "left": 297.6,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled1",
+      "top": 377.54,
+      "left": 182.63,
+      "attrs": { "i2cAddress": "0x3c" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -84,
+      "left": 174.6,
+      "attrs": { "volume": "0.1" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 589.55,
+      "left": -67.2,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 522.35,
+      "left": 403.2,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 522.35,
+      "left": -19.2,
+      "attrs": { "value": "1000" }
+    }
+  ],
+  "connections": [
+    [ "bz1:1", "uno:GND.1", "black", [ "h-38.4", "v38.4", "h-0.3" ] ],
+    [ "bz1:2", "uno:9", "red", [ "v19.2", "h-0.4", "v96" ] ],
+    [ "oled1:SCL", "uno:A5", "purple", [ "v-19.2", "h92" ] ],
+    [ "oled1:SDA", "uno:A4", "blue", [ "v-28.8", "h38.47", "v-57.5" ] ],
+    [ "oled1:VCC", "uno:5V", "red", [ "v-28.8", "h-22.85" ] ],
+    [ "oled1:GND", "uno:GND.2", "black", [ "v0" ] ],
+    [ "btn3:1.r", "uno:4", "green", [ "h19.4", "v-460.8", "h-119.1" ] ],
+    [ "btn2:1.r", "btn3:2.l", "red", [ "v0" ] ],
+    [ "btn2:1.r", "btn1:2.r", "red", [ "v0" ] ],
+    [ "btn1:2.r", "uno:5V", "red", [ "h19.4", "v-191.8", "h63.4" ] ],
+    [ "uno:3", "r1:2", "gold", [ "h-408.8", "v566.4", "h201.6", "v-86.4" ] ],
+    [ "r1:2", "btn2:2.l", "gold", [ "v0" ] ],
+    [ "btn1:1.l", "r3:2", "orange", [ "h0" ] ],
+    [ "r3:2", "uno:2", "orange", [ "h-1.2", "v-441.6", "h245.5" ] ],
+    [ "btn3:1.r", "r2:1", "green", [ "v0" ] ],
+    [ "r2:2", "uno:GND.1", "black", [ "v-489.6", "h-299.1" ] ],
+    [ "r1:1", "uno:GND.1", "black", [ "v-556.8", "h230.1" ] ],
+    [ "r3:1", "uno:GND.1", "black", [ "v-489.6", "h182.1" ] ]
+  ],
+  "dependencies": {}
+}

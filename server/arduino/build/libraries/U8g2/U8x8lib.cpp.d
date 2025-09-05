@@ -1,0 +1,19 @@
+/Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/build/libraries/U8g2/U8x8lib.cpp.o: \
+ /Users/erikzavarelli/Documents/Arduino/libraries/U8g2/src/U8x8lib.cpp \
+ /Users/erikzavarelli/Documents/Arduino/libraries/U8g2/src/U8x8lib.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Arduino.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/binary.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/WCharacter.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/WString.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/HardwareSerial.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Stream.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Print.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Printable.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/USBAPI.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Arduino.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/variants/standard/pins_arduino.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Print.h \
+ /Users/erikzavarelli/Documents/Arduino/libraries/U8g2/src/clib/u8x8.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/libraries/SPI/src/SPI.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/libraries/Wire/src/Wire.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Stream.h

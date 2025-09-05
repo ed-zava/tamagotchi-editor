@@ -1,0 +1,29 @@
+/Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/build/sketch/arduino.ino.cpp.o: \
+ /Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/build/sketch/arduino.ino.cpp \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Arduino.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/binary.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/WCharacter.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/WString.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/HardwareSerial.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Stream.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Print.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Printable.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/USBAPI.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Arduino.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/variants/standard/pins_arduino.h \
+ /Users/erikzavarelli/Documents/Arduino/libraries/U8g2/src/U8g2lib.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Print.h \
+ /Users/erikzavarelli/Documents/Arduino/libraries/U8g2/src/U8x8lib.h \
+ /Users/erikzavarelli/Documents/Arduino/libraries/U8g2/src/clib/u8x8.h \
+ /Users/erikzavarelli/Documents/Arduino/libraries/U8g2/src/clib/u8g2.h \
+ /Users/erikzavarelli/Documents/Arduino/libraries/U8g2/src/clib/u8x8.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/libraries/Wire/src/Wire.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/Stream.h \
+ /Users/erikzavarelli/Library/Arduino15/packages/arduino/hardware/avr/1.8.6/libraries/EEPROM/src/EEPROM.h \
+ /Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/build/sketch/tamalib.h \
+ /Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/build/sketch/cpu.h \
+ /Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/build/sketch/hal.h \
+ /Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/build/sketch/hal_types.h \
+ /Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/build/sketch/hw.h \
+ /Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/build/sketch/bitmaps.h \
+ /Users/erikzavarelli/git_repos/tamagachi-editor/server/arduino/build/sketch/hardcoded_state.h
